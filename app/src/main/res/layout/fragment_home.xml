@@ -153,11 +153,20 @@
                     android:id="@+id/btnToTwelfth"
                     android:layout_width="0dp"
                     android:layout_height="52dp"
-                    android:layout_columnSpan="2"
-                    android:layout_columnWeight="2"
+                    android:layout_columnWeight="1"
                     android:layout_margin="6dp"
                     android:backgroundTint="#EE788B"
-                    android:text="Pertemuan 12 (API CatFact &amp; Gallery)"
+                    android:text="Pertemuan 12 (API)"
+                    app:cornerRadius="16dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnToThirteenth"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_columnWeight="1"
+                    android:layout_margin="6dp"
+                    android:backgroundTint="#00838F"
+                    android:text="Pertemuan 13 (Room)"
                     app:cornerRadius="16dp" />
 
             </GridLayout>

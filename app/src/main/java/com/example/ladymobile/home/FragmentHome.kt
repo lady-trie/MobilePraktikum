@@ -87,6 +87,11 @@ class FragmentHome : Fragment() {
             startActivity(intent)
         }
 
+        binding.btnToThirteenth.setOnClickListener {
+            val intent = Intent(requireContext(), com.example.ladymobile.note.NoteFormActivity::class.java)
+            startActivity(intent)
+        }
+
         // CatFact Quote Refresh Setup
         fetchQuote()
 

@@ -95,6 +95,12 @@
             android:name=".pertemuan_12.TwelfthActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <!-- Pertemuan 13 Note Form Activity -->
+        <activity
+            android:name=".note.NoteFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

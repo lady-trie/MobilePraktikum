@@ -10,6 +10,7 @@ import com.example.ladymobile.databinding.ActivityMainHubBinding
 import com.example.ladymobile.home.FragmentHome
 import com.example.ladymobile.home.MoreFragment
 import com.example.ladymobile.message.MessageFragment
+import com.example.ladymobile.note.NoteFragment
 
 class MainActivity : AppCompatActivity() {
 
@@ -36,6 +37,10 @@ class MainActivity : AppCompatActivity() {
             when (item.itemId) {
                 R.id.navigation_home -> {
                     replaceFragment(FragmentHome())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 R.id.navigation_message -> {
